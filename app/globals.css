@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  body {
+    background-color: #fdf8f0;
+    color: #2c1810;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f7edd8;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d4a55a;
+    border-radius: 3px;
+  }
+}
+
+@layer utilities {
+  .active\:scale-98:active {
+    transform: scale(0.98);
+  }
+}
